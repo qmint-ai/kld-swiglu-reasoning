@@ -1,65 +1,60 @@
-# When Per-Token KL Divergence Misranks Low-Bit LLMs: SwiGLU Scaling and Reasoning Under Token Budgets
+# When Per-Token KL Divergence Misranks Low-Bit LLMs
 
-Official reproducibility archive, Algorithm 1 offline VP patcher, per-item evaluation outcomes, cluster-bootstrap & multiplicity verifiers, and publication figure generator for:
+Official reproducibility archive, Algorithm 1 offline VP patcher, compact per-item outcomes (`24,818` rollouts), cluster-bootstrap & multiplicity verifiers, and figure generator for:
 
 > **Thuat Nguyen (2026).** *When Per-Token KL Divergence Misranks Low-Bit LLMs: SwiGLU Scaling and Reasoning Under Token Budgets.*  
-> Zenodo Preprint v1 DOI: [`10.5281/zenodo.25321243`](https://doi.org/10.5281/zenodo.25321243) (Concept DOI: [`10.5281/zenodo.25321242`](https://doi.org/10.5281/zenodo.25321242))
+> **Preprint (Zenodo v1 DOI):** [`10.5281/zenodo.25321243`](https://doi.org/10.5281/zenodo.25321243) (Concept DOI: [`10.5281/zenodo.25321242`](https://doi.org/10.5281/zenodo.25321242)) · **PDF:** [`paper/`](paper/Nguyen2026_PerToken_KLD_SwiGLU_Scaling_Reasoning.pdf)
+
+### Key Findings
+- **Near-Cubic SwiGLU Write-Norm Scaling:** Multiplicative scale bloat across `gate`/`up`/`down` inflates isolated MLP write norms by `+7.18–8.08%` (`g_act = 1.063–1.064`). Zero-extra-bit, calibration-free per-superblock Variance Preservation (**Algorithm 1**, `All-VP`) restores `g_act = 0.974–0.975` (`≈ cos³θ`) with zero runtime patches.
+- **Decoding-Regime Alignment:** Under standard 4-seed stochastic decoding (`T=0.6`, 4K), lowest-KLD `All-VP` wins `4/4` seeds (`60.60%` vs `58.60%` `MLP-VP`, `p = 0.0091`, `q_BH = 0.0429`), and leads `GPQA` (`+9.09 pp`, `p = 0.0051`) and `HumanEval+` (`+4.88 pp`). Tight-budget greedy 3K evaluation can invert apparent rankings without surviving multiplicity control.
+- **Transparent Multiplicity Audit:** Across all `m = 33` expanded contrasts (`7` survive BH-FDR at `q < 0.05`, `1` survives BY), plus `6` post-hoc Holm regime-shift contrasts and all `9` retrospective minimum-Wiki-KLD selection groups.
 
 ---
 
-## 1. Quick CPU-Only Verification
-
-Install lightweight Python dependencies:
+## Quickstart (CPU-Only, ~10 s)
 
 ```bash
 pip install -r requirements.txt
-```
 
-1. **Summary & Multiplicity Audit (Python standard library only):** verifies all 6 Table 1 isolated SwiGLU hook variants (`g_act`, MLP write norm, orthogonal noise, `gamma_emp`, `ΔH`), exact McNemar $p$-values (E2/E3), 4-seed E4b averages, all 33 Benjamini–Hochberg (`q_BH`) & Benjamini–Yekutieli (`q_BY`) contrasts (Table 9), and the 6-contrast Holm–Bonferroni regime-shift audit:
-
-```bash
+# 1. Verify Table 1 (all 6 variants), E2/E3 McNemar, 33-contrast BH/BY (Table 9), & 6-contrast Holm (stdlib only)
 python3 repro_stats_and_bh.py
-```
 
-2. **Full Per-Item McNemar & Cluster-Bootstrap Recomputation (`numpy`):** independently recomputes every E2/E3/GPQA McNemar `(b, c, p)` (`b - c == delta_correct`), all E4b `B=10,000` (`seed=42`) bootstraps, all 6 regime-shift `B=50,000` (`seed=20261217`) bootstraps + Holm adjustments, all 3 MATH-150 `150-ID` pooled cluster bootstraps, and both HumanEval+ `164-ID` pooled cluster bootstraps directly from the bundled per-item outcomes (`results/per_item_outcomes.json.gz` — 102 logs, 24,818 rollouts + `results/v2_qk_vo_ablation.json`):
-
-```bash
+# 2. Recompute all McNemar pairs & cluster bootstraps (B=10K/50K) directly from per-item outcomes
 python3 repro_bootstraps.py
-```
 
-3. **Algorithm 1 Offline VP Patcher & Group-128 RTN3 SwiGLU Demo (`numpy`):**
-
-```bash
+# 3. Self-test Algorithm 1 GGUF VP patcher (IQ3_S / IQ3_XXS / Q3_K) & group-128 RTN3 SwiGLU demo
 python3 scripts/patch_gguf_vp.py --self-test
 python3 scripts/rtn3_vp_demo.py
-```
 
-*(To patch a real GGUF checkpoint against its BF16 reference with zero extra bits, install `gguf` or pass `--ggml-bin-dir` pointing to a `llama.cpp` build containing `libggml-base`, then run `python3 scripts/patch_gguf_vp.py --bf16 ... --stock ... --out ... --codec IQ3_S --profile All-VP`.)*
-
-4. **Regenerate all 7 publication figures (PDF + PNG) directly from `results/` into `figures/`:**
-
-```bash
+# 4. Regenerate all 7 publication figures (PDF + PNG) into figures/
 python3 scripts/generate_figures.py
 ```
 
-*(Figure filename mapping: `fig1_kld_reasoning_inversion` = Fig. 1, `fig2_mech_audit_and_dual_pareto` = Fig. 2, `fig3_qwen4_causal_and_fair_aime` = Fig. 3, `fig2_moe_rank_and_specialization` = Fig. 4, `fig4_realquant_fullbench_and_aime` = Fig. 5, `fig5_generalization_q3ks_qwen3_sweep` = Fig. 6, `fig6_p1_pytorch_regime_bf16` = Fig. 7.)*
+To patch a real GGUF checkpoint against its BF16 reference (`0` extra bits), install `gguf` or pass `--ggml-bin-dir` (directory containing `libggml-base`):
+```bash
+python3 scripts/patch_gguf_vp.py --bf16 model-BF16.gguf --stock model-IQ3_S.gguf --out model-All_VP.gguf --codec IQ3_S --profile All-VP
+```
 
 ---
 
-## 2. Repository Layout
+## Repository Layout
 
-- `repro_stats_and_bh.py` — Standalone Table 1, E2/E3 McNemar, Table 9 (33-contrast BH/BY), and 6-contrast Holm verifier (stdlib only)
-- `repro_bootstraps.py` — Full per-item McNemar & cluster-bootstrap recomputer (`B=10,000` & `B=50,000`) directly from per-item outcomes
-- `scripts/patch_gguf_vp.py` — Algorithm 1 offline, calibration-free per-superblock FP16 scale patcher for `IQ3_S`, `IQ3_XXS`, and `Q3_K` (`All-VP`, `MLP-VP`, `MLP+QK-VP`, `MLP+VO-VP`, `RS-VP`, `Asym-VP`)
-- `scripts/rtn3_vp_demo.py` — Standalone group-128 3-bit RTN + SwiGLU near-cubic scaling demonstration
-- `scripts/generate_figures.py` — Regenerates Figures 1–7 from `results/` (`numpy`, `matplotlib`)
-- `results/` — Verified experimental JSON archives across all four model families (`Qwen4-35B-A3B` MoE, `DeepSeek-R1-Distill-Llama-8B`, `DeepSeek-R1-Distill-Qwen-7B`, `Qwen3-8B`), three 3-bit quantizers (`IQ3_S`, `Q3_K_S`, PyTorch group-128 RTN), `moe_baselines_and_table3.json`, `provenance_manifest.json`, and compact per-item outcomes (`per_item_outcomes.json.gz`, 102 evaluation logs / 24,818 rollouts, stripped of raw prose text to keep the repository lightweight).
-- `paper/Nguyen2026_PerToken_KLD_SwiGLU_Scaling_Reasoning.pdf` — Exact byte-identical Zenodo v1 archival PDF (`MD5: 57d52f0e4e3f6fb5e566d9ef0d5a184c`)
-- `requirements.txt`, `CITATION.cff`, `LICENSE` — Dependencies, CFF 1.2.0 metadata, and MIT license
+| Path | Description |
+|---|---|
+| `repro_stats_and_bh.py` | Stdlib-only verifier for Table 1, E2/E3 McNemar, Table 9 (`m=33` BH/BY), and 6-contrast Holm |
+| `repro_bootstraps.py` | Full per-item McNemar & cluster-bootstrap recomputer (`B=10,000` & `B=50,000`) |
+| `scripts/patch_gguf_vp.py` | Algorithm 1 offline FP16 superblock scale patcher (`IQ3_S`, `IQ3_XXS`, `Q3_K`; 6 profiles) |
+| `scripts/rtn3_vp_demo.py` | Standalone CPU-only group-128 3-bit RTN + SwiGLU near-cubic scaling demo |
+| `scripts/generate_figures.py` | Regenerates Figures 1–7 byte-identically from `results/` *(see mapping below)* |
+| `results/` | Verified JSON archives across 4 model families (`Qwen4-35B-A3B`, `R1-Distill-Llama-8B`, `R1-Distill-Qwen-7B`, `Qwen3-8B`), `moe_baselines_and_table3.json`, `provenance_manifest.json`, and `per_item_outcomes.json.gz` (**102** logs / **24,818** rollouts, prose-stripped) |
+| `paper/` | Exact byte-identical Zenodo v1 archival PDF (`MD5: 57d52f0e4e3f6fb5e566d9ef0d5a184c`) |
+
+*Figure filename mapping:* `fig1_kld_reasoning_inversion` (Fig. 1), `fig2_mech_audit_and_dual_pareto` (Fig. 2), `fig3_qwen4_causal_and_fair_aime` (Fig. 3), `fig2_moe_rank_and_specialization` (Fig. 4), `fig4_realquant_fullbench_and_aime` (Fig. 5), `fig5_generalization_q3ks_qwen3_sweep` (Fig. 6), `fig6_p1_pytorch_regime_bf16` (Fig. 7).
 
 ---
 
-## 3. Citation
+## Citation
 
 ```bibtex
 @misc{nguyen2026kldswiglu,
