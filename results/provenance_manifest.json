@@ -1,0 +1,515 @@
+{
+  "generated_on": "2026-12-17",
+  "bootstrap_protocol": {
+    "primary_multiseed": "B=10000, seed=42, np.random.default_rng, 95% percentile CI, centered two-sided p = mean(|bd - obs| >= |obs|)",
+    "cluster_and_posthoc": "B=50000, seed=20261217, independent per-contrast np.random.default_rng(20261217), 95% percentile CI, centered two-sided p"
+  },
+  "per_item_audits": {
+    "e2_rtn3_mcnemar": {
+      "math150_vs_base": {
+        "All_VP": {
+          "b": 27,
+          "c": 7,
+          "p": 0.00082
+        },
+        "Asym_VP_QKO": {
+          "b": 28,
+          "c": 6,
+          "p": 0.0002
+        },
+        "Asym_VP_1015": {
+          "b": 27,
+          "c": 6,
+          "p": 0.00032
+        },
+        "Asym_VP_103": {
+          "b": 27,
+          "c": 8,
+          "p": 0.00188
+        }
+      },
+      "heplus_vs_base": {
+        "All_VP": {
+          "b": 16,
+          "c": 8,
+          "p": 0.15159
+        },
+        "Asym_VP_QKO": {
+          "b": 21,
+          "c": 8,
+          "p": 0.02412
+        },
+        "Asym_VP_1015": {
+          "b": 18,
+          "c": 4,
+          "p": 0.00434
+        },
+        "Asym_VP_103": {
+          "b": 21,
+          "c": 8,
+          "p": 0.02412
+        }
+      }
+    },
+    "e3_math500_mcnemar": {
+      "MLP_vs_stock": {
+        "b": 41,
+        "c": 16,
+        "p": 0.00126
+      },
+      "All_vs_stock": {
+        "b": 39,
+        "c": 20,
+        "p": 0.01834
+      },
+      "MLP_vs_All": {
+        "b": 23,
+        "c": 17,
+        "p": 0.42959
+      }
+    },
+    "e4b_4seed": {
+      "per_seed_pct": {
+        "IQ3_S_All_VP": {
+          "101": 59.6,
+          "102": 61.4,
+          "103": 61.8,
+          "104": 59.6
+        },
+        "IQ3_S_MLP_VP": {
+          "101": 58.4,
+          "102": 60.4,
+          "103": 57.6,
+          "104": 58.0
+        },
+        "IQ3_S_stock": {
+          "101": 56.6,
+          "102": 59.2,
+          "103": 60.0,
+          "104": 59.4
+        }
+      },
+      "pass4_count": {
+        "IQ3_S_All_VP": 347,
+        "IQ3_S_MLP_VP": 341,
+        "IQ3_S_stock": 342
+      },
+      "All_vs_MLP_B10k_s42": {
+        "n": 500,
+        "diff_pp": 2.0,
+        "ci95_pp": [
+          0.55,
+          3.5
+        ],
+        "p": 0.0091
+      },
+      "All_vs_stock_B10k_s42": {
+        "n": 500,
+        "diff_pp": 1.8,
+        "ci95_pp": [
+          0.3,
+          3.3
+        ],
+        "p": 0.0215
+      },
+      "MLP_vs_stock_B10k_s42": {
+        "n": 500,
+        "diff_pp": -0.2,
+        "ci95_pp": [
+          -1.6,
+          1.2
+        ],
+        "p": 0.8121
+      }
+    },
+    "regime_shifts_B50k_s20261217": {
+      "run1_T4": {
+        "All_minus_MLP": {
+          "n": 500,
+          "diff_pp": 3.6,
+          "ci95_pp": [
+            0.5,
+            6.85
+          ],
+          "p": 0.02734
+        },
+        "All_minus_stock": {
+          "n": 500,
+          "diff_pp": 0.0,
+          "ci95_pp": [
+            -3.0,
+            3.0
+          ],
+          "p": 1.0
+        },
+        "MLP_minus_stock": {
+          "n": 500,
+          "diff_pp": -3.6,
+          "ci95_pp": [
+            -6.95,
+            -0.2
+          ],
+          "p": 0.03882
+        }
+      },
+      "run2_E3": {
+        "All_minus_MLP": {
+          "n": 500,
+          "diff_pp": 3.2,
+          "ci95_pp": [
+            0.4,
+            6.05
+          ],
+          "p": 0.02914
+        },
+        "All_minus_stock": {
+          "n": 500,
+          "diff_pp": -2.0,
+          "ci95_pp": [
+            -5.45,
+            1.4
+          ],
+          "p": 0.25648
+        },
+        "MLP_minus_stock": {
+          "n": 500,
+          "diff_pp": -5.2,
+          "ci95_pp": [
+            -8.55,
+            -1.95
+          ],
+          "p": 0.00196
+        }
+      }
+    },
+    "math150_cluster_150ID_B50k": {
+      "MLP_vs_RS": {
+        "n": 150,
+        "diff_pp": 6.67,
+        "ci95_pp": [
+          2.33,
+          11.0
+        ],
+        "p": 0.00308
+      },
+      "MLP_vs_All": {
+        "n": 150,
+        "diff_pp": 4.0,
+        "ci95_pp": [
+          0.33,
+          8.0
+        ],
+        "p": 0.05098
+      },
+      "MLP_vs_stock": {
+        "n": 150,
+        "diff_pp": 2.67,
+        "ci95_pp": [
+          -2.0,
+          7.67
+        ],
+        "p": 0.31122
+      }
+    },
+    "bf16_664ID_B50k": {
+      "model_item_weighted": {
+        "diff_pp": 2.58,
+        "ci95_pp": [
+          0.37,
+          4.79
+        ],
+        "p": 0.02252
+      },
+      "per_problem_weighted": {
+        "diff_pp": 2.64,
+        "ci95_pp": [
+          0.23,
+          5.05
+        ],
+        "p": 0.03364
+      }
+    },
+    "h8_full40_summary": {
+      "kld": {
+        "wiki": {
+          "kld": 0.11246,
+          "ppl": 5.5421,
+          "same_top_p": 87.39,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.06182,
+          "ppl": 1.8077,
+          "same_top_p": 95.487,
+          "rc": 0
+        }
+      }
+    }
+  },
+  "humaneval_plus_164ID_B50k": {
+    "All_vs_stock": {
+      "n": 164,
+      "diff_pp": 4.88,
+      "ci95_pp": [
+        0.61,
+        9.15
+      ],
+      "p": 0.02628
+    },
+    "All_vs_MLP": {
+      "n": 164,
+      "diff_pp": 4.27,
+      "ci95_pp": [
+        -0.3,
+        8.84
+      ],
+      "p": 0.07996
+    }
+  },
+  "gguf_superblock_patch_audit_qwen7b": {
+    "IQ3_S_clip_085_115": {
+      "tensors": 168,
+      "skipped_attn_v_q4k": 28,
+      "superblocks": 25288704,
+      "zero_w": 0,
+      "zero_wh": 0,
+      "clip_lo": 595,
+      "clip_hi": 42,
+      "clip_pct": 0.00252,
+      "err_pct": {
+        "p50": 0.0176,
+        "p95": 0.0368,
+        "p99": 0.0452,
+        "p999": 0.158,
+        "max": 34.84
+      }
+    },
+    "Q3_K_S_clip_080_125": {
+      "tensors": 196,
+      "skipped_attn_v": 0,
+      "superblocks": 25489408,
+      "zero_w": 0,
+      "zero_wh": 0,
+      "clip_lo": 0,
+      "clip_hi": 1,
+      "clip_pct": 4e-06,
+      "err_pct": {
+        "p50": 0.018,
+        "p95": 0.0375,
+        "p99": 0.0429,
+        "p999": 0.047,
+        "max": 23.22
+      }
+    }
+  },
+  "qwen4_puredefudge_vs_rowcoupled_payload_audit": {
+    "identical_ffn_down_tensors": "8/8",
+    "identical_gate_up_codeword_payloads_bytes_2_110": "16/16",
+    "diff": 0
+  },
+  "cuda_binaries": {
+    "version": "1.1.1-dev (build 0, commit unknown; GNU 13.3.0; Release; GGML_CUDA=ON; GGML_CUDA_FA=ON; GGML_CUDA_GRAPHS=ON; CMAKE_CUDA_ARCHITECTURES=120a-real)",
+    "llama_server_sha256": "2f5949b3ef838a6f02fe7e79111b97650dcc142c5cdf4d1c7797c0c3b4f8fbc1",
+    "llama_perplexity_sha256": "7b110f7c5c49c8cd02ec6c0b9c6e8f5cb3ab2b25f252f8cfe2ec7f327eb07ac0"
+  },
+  "symmetric_bh_by_family_m33": [
+    {
+      "name": "RTN3 Q7 M150 Asym_QKO vs Base",
+      "p": 0.0002,
+      "q_bh": 0.0066,
+      "q_by": 0.027
+    },
+    {
+      "name": "RTN3 Q7 M150 All_VP vs Base",
+      "p": 0.00082,
+      "q_bh": 0.0132,
+      "q_by": 0.054
+    },
+    {
+      "name": "Qwen4 Full40 vs PureDeFudge AIME24",
+      "p": 0.0012,
+      "q_bh": 0.0132,
+      "q_by": 0.054
+    },
+    {
+      "name": "IQ3_S M150 150-ID MLP_VP vs RS_VP",
+      "p": 0.00308,
+      "q_bh": 0.0254,
+      "q_by": 0.1039
+    },
+    {
+      "name": "RTN3 Q7 HE+ Asym_1015 vs Base",
+      "p": 0.00434,
+      "q_bh": 0.0281,
+      "q_by": 0.1147
+    },
+    {
+      "name": "IQ3_S L8 GPQA All_VP vs stock",
+      "p": 0.0051,
+      "q_bh": 0.0281,
+      "q_by": 0.1147
+    },
+    {
+      "name": "4-seed Q7 M500 All_VP vs MLP_VP",
+      "p": 0.0091,
+      "q_bh": 0.0429,
+      "q_by": 0.1754
+    },
+    {
+      "name": "4-seed Q7 M500 All_VP vs stock",
+      "p": 0.0215,
+      "q_bh": 0.0801,
+      "q_by": 0.3275
+    },
+    {
+      "name": "BF16 664-ID cluster pool (model-item)",
+      "p": 0.02252,
+      "q_bh": 0.0801,
+      "q_by": 0.3275
+    },
+    {
+      "name": "IQ3_S HE+ 164-ID All_VP vs stock",
+      "p": 0.02628,
+      "q_bh": 0.0801,
+      "q_by": 0.3275
+    },
+    {
+      "name": "Qwen4 Full40 vs PureDeFudge AIME comb.",
+      "p": 0.0267,
+      "q_bh": 0.0801,
+      "q_by": 0.3275
+    },
+    {
+      "name": "BF16 Q7 M500 3K",
+      "p": 0.0357,
+      "q_bh": 0.0982,
+      "q_by": 0.4014
+    },
+    {
+      "name": "IQ3_S Q7 M500 MLP_VP vs stock",
+      "p": 0.04635,
+      "q_bh": 0.112,
+      "q_by": 0.458
+    },
+    {
+      "name": "Qwen4 4-Bench PureDeFudge vs RowCoupled",
+      "p": 0.04752,
+      "q_bh": 0.112,
+      "q_by": 0.458
+    },
+    {
+      "name": "IQ3_S M150 150-ID MLP_VP vs All_VP",
+      "p": 0.05098,
+      "q_bh": 0.1122,
+      "q_by": 0.4586
+    },
+    {
+      "name": "Qwen4 Fair AIME PureDeFudge vs Ultra",
+      "p": 0.0712,
+      "q_bh": 0.1469,
+      "q_by": 0.6004
+    },
+    {
+      "name": "IQ3_S HE+ 164-ID All_VP vs MLP_VP",
+      "p": 0.07996,
+      "q_bh": 0.1552,
+      "q_by": 0.6346
+    },
+    {
+      "name": "Qwen4 4-Bench PureDeFudge vs Ultra",
+      "p": 0.1038,
+      "q_bh": 0.1903,
+      "q_by": 0.7781
+    },
+    {
+      "name": "Qwen4 4-Bench PureDeFudge vs DeFudged",
+      "p": 0.118,
+      "q_bh": 0.2049,
+      "q_by": 0.838
+    },
+    {
+      "name": "RTN3 Q7 HE+ All_VP vs Base",
+      "p": 0.15159,
+      "q_bh": 0.2501,
+      "q_by": 1.0
+    },
+    {
+      "name": "Qwen3-8B 3K M150 All_VP vs stock",
+      "p": 0.21,
+      "q_bh": 0.3286,
+      "q_by": 1.0
+    },
+    {
+      "name": "Qwen4 Fair AIME PureDeFudge vs DeFudged",
+      "p": 0.2191,
+      "q_bh": 0.3286,
+      "q_by": 1.0
+    },
+    {
+      "name": "Q3_K_S L8 M150 Asym_VP vs stock",
+      "p": 0.2295,
+      "q_bh": 0.3293,
+      "q_by": 1.0
+    },
+    {
+      "name": "IQ3_S Q7 M500 MLP_VP vs All_VP",
+      "p": 0.34968,
+      "q_bh": 0.4808,
+      "q_by": 1.0
+    },
+    {
+      "name": "8K Fair AIME Q7 All_VP vs MLP_VP",
+      "p": 0.486,
+      "q_bh": 0.6398,
+      "q_by": 1.0
+    },
+    {
+      "name": "Qwen3-8B 8K M150 All_VP vs stock",
+      "p": 0.508,
+      "q_bh": 0.6398,
+      "q_by": 1.0
+    },
+    {
+      "name": "BF16 Q7 HE+ 3K",
+      "p": 0.52347,
+      "q_bh": 0.6398,
+      "q_by": 1.0
+    },
+    {
+      "name": "IQ3_S L8 M500 All_VP vs stock",
+      "p": 0.5764,
+      "q_bh": 0.6793,
+      "q_by": 1.0
+    },
+    {
+      "name": "IQ3_S L8 M500 MLP_VP vs stock",
+      "p": 0.6683,
+      "q_bh": 0.7605,
+      "q_by": 1.0
+    },
+    {
+      "name": "BF16 L8 M150 3K",
+      "p": 0.80362,
+      "q_bh": 0.8645,
+      "q_by": 1.0
+    },
+    {
+      "name": "4-seed Q7 M500 MLP_VP vs stock",
+      "p": 0.8121,
+      "q_bh": 0.8645,
+      "q_by": 1.0
+    },
+    {
+      "name": "Qwen4 Full40 vs PureDeFudge AIME25",
+      "p": 0.9279,
+      "q_bh": 0.9569,
+      "q_by": 1.0
+    },
+    {
+      "name": "IQ3_S Q7 GPQA All_VP vs stock",
+      "p": 1.0,
+      "q_bh": 1.0,
+      "q_by": 1.0
+    }
+  ]
+}

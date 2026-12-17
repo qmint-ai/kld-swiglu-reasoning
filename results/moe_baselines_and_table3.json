@@ -1,0 +1,36 @@
+{
+  "qwen4_prestige_baselines": {
+    "H7_Mac24": {
+      "wiki_kld": 0.11353,
+      "total_correct": 948,
+      "math500_pct": 91.4,
+      "mmlu_pro_250_pct": 79.6,
+      "gpqa_198_pct": 71.21,
+      "humaneval_plus_pct": 92.07
+    },
+    "H7_Mac24_Ultra": {
+      "wiki_kld": 0.11007,
+      "math500_pct": 90.2,
+      "mmlu_pro_250_pct": 78.0,
+      "gpqa_198_pct": 71.21,
+      "humaneval_plus_pct": 89.63
+    }
+  },
+  "table3_moe_rank_trap_kld_deltas": {
+    "regimes": [
+      "Prose 0..39",
+      "Routed 0..39",
+      "Multi 0..39",
+      "Prose 0..7",
+      "Multi 0..7 deq",
+      "Multi 0..7 BF16",
+      "H7-Mac24 0..7"
+    ],
+    "code_delta_pct": [30.81, 22.65, 18.67, 3.46, 1.28, 0.06, 0.79],
+    "wiki_delta_pct": [-0.56, -1.91, -1.17, -2.49, -2.37, -1.48, -3.99]
+  },
+  "native_mlp_vp_stock_attn_rho": {
+    "DeepSeek-R1-Distill-Qwen-7B": 1.02695,
+    "DeepSeek-R1-Distill-Llama-8B": 1.02936
+  }
+}

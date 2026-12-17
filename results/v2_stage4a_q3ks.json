@@ -1,0 +1,226 @@
+{
+  "models": {
+    "DeepSeek-R1-Distill-Qwen-7B": {
+      "variants": {
+        "Q3_K_S_stock": {
+          "size_gb": 3.705,
+          "kld": {
+            "wiki": {
+              "kld": 0.16213,
+              "ppl": 21.1292,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.07413,
+              "ppl": 3.4787,
+              "rc": 0
+            }
+          },
+          "math150": {
+            "n": 150,
+            "correct": 84,
+            "acc_pct": 56.0,
+            "truncated": 46,
+            "mean_tok": 1833.0,
+            "by_level": {
+              "1": "23/30",
+              "2": "21/30",
+              "3": "19/30",
+              "4": "12/30",
+              "5": "9/30"
+            },
+            "sec": 217.1
+          }
+        },
+        "Q3_K_S_All_VP": {
+          "size_gb": 3.705,
+          "kld": {
+            "wiki": {
+              "kld": 0.16305,
+              "ppl": 21.2905,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.07357,
+              "ppl": 3.4733,
+              "rc": 0
+            }
+          },
+          "math150": {
+            "n": 150,
+            "correct": 80,
+            "acc_pct": 53.33,
+            "truncated": 48,
+            "mean_tok": 1832.1,
+            "by_level": {
+              "1": "25/30",
+              "2": "20/30",
+              "3": "17/30",
+              "4": "10/30",
+              "5": "8/30"
+            },
+            "sec": 213.3
+          },
+          "vs_stock": {
+            "cand_wins": 4,
+            "ref_wins": 8,
+            "mcnemar_p": 0.3877
+          }
+        },
+        "Q3_K_S_Asym_VP": {
+          "size_gb": 3.705,
+          "kld": {
+            "wiki": {
+              "kld": 0.18153,
+              "ppl": 21.7535,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.08733,
+              "ppl": 3.5341,
+              "rc": 0
+            }
+          },
+          "math150": {
+            "n": 150,
+            "correct": 83,
+            "acc_pct": 55.33,
+            "truncated": 49,
+            "mean_tok": 1889.8,
+            "by_level": {
+              "1": "25/30",
+              "2": "19/30",
+              "3": "19/30",
+              "4": "10/30",
+              "5": "10/30"
+            },
+            "sec": 218.3
+          },
+          "vs_stock": {
+            "cand_wins": 5,
+            "ref_wins": 6,
+            "mcnemar_p": 1.0
+          },
+          "vs_all_vp": {
+            "cand_wins": 8,
+            "ref_wins": 5,
+            "mcnemar_p": 0.58105
+          }
+        }
+      },
+      "build_meta": {
+        "all_vp": {
+          "qtype": "Q3_K",
+          "n_mlp": 84,
+          "n_attn": 112,
+          "mlp_rho_before": 0.9924,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 0.98861,
+          "attn_rho_after": 1.0,
+          "sec": 215.3
+        },
+        "asym_vp": {
+          "qtype": "Q3_K",
+          "n_mlp": 84,
+          "n_attn": 112,
+          "mlp_rho_before": 0.9924,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 0.98861,
+          "attn_rho_after": 1.03,
+          "sec": 374.4
+        }
+      }
+    },
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "variants": {
+        "Q3_K_S_stock": {
+          "size_gb": 3.87,
+          "kld": {
+            "wiki": {
+              "kld": 0.2728,
+              "ppl": 12.4393,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.1454,
+              "ppl": 3.119,
+              "rc": 0
+            }
+          },
+          "math150": {
+            "n": 150,
+            "correct": 74,
+            "acc_pct": 49.33,
+            "truncated": 45,
+            "mean_tok": 1526.7,
+            "by_level": {
+              "1": "22/30",
+              "2": "20/30",
+              "3": "17/30",
+              "4": "9/30",
+              "5": "6/30"
+            },
+            "sec": 205.0
+          }
+        },
+        "Q3_K_S_All_VP": {
+          "size_gb": 3.87,
+          "kld": {
+            "wiki": {
+              "kld": 0.30078,
+              "ppl": 12.7348,
+              "rc": 0
+            },
+            "code": {
+              "kld": 0.15469,
+              "ppl": 3.153,
+              "rc": 0
+            }
+          },
+          "math150": {
+            "n": 150,
+            "correct": 77,
+            "acc_pct": 51.33,
+            "truncated": 39,
+            "mean_tok": 1484.2,
+            "by_level": {
+              "1": "23/30",
+              "2": "20/30",
+              "3": "16/30",
+              "4": "12/30",
+              "5": "6/30"
+            },
+            "sec": 192.5
+          },
+          "vs_stock": {
+            "cand_wins": 11,
+            "ref_wins": 8,
+            "mcnemar_p": 0.64761
+          }
+        }
+      },
+      "build_meta": {
+        "all_vp": {
+          "qtype": "Q3_K",
+          "n_mlp": 96,
+          "n_attn": 128,
+          "mlp_rho_before": 0.99488,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 0.99268,
+          "attn_rho_after": 1.0,
+          "sec": 419.5
+        },
+        "asym_vp": {
+          "qtype": "Q3_K",
+          "n_mlp": 96,
+          "n_attn": 128,
+          "mlp_rho_before": 0.99488,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 0.99268,
+          "attn_rho_after": 1.03,
+          "sec": 332.8
+        }
+      }
+    }
+  }
+}

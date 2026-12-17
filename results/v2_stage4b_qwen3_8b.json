@@ -1,0 +1,124 @@
+{
+  "model_id": "Qwen/Qwen3-8B",
+  "variants": {
+    "IQ3_S_stock": {
+      "size_gb": 4.033,
+      "kld": {
+        "wiki": {
+          "kld": 0.08217,
+          "ppl": 8.5275,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.03672,
+          "ppl": 2.5523,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 68,
+        "acc_pct": 45.33,
+        "truncated": 85,
+        "mean_tok": 2667.9,
+        "by_level": {
+          "1": "24/30",
+          "2": "18/30",
+          "3": "15/30",
+          "4": "4/30",
+          "5": "7/30"
+        },
+        "sec": 422.8
+      }
+    },
+    "IQ3_S_All_VP": {
+      "size_gb": 4.033,
+      "kld": {
+        "wiki": {
+          "kld": 0.08132,
+          "ppl": 8.7207,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.03598,
+          "ppl": 2.5761,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 74,
+        "acc_pct": 49.33,
+        "truncated": 80,
+        "mean_tok": 2605.6,
+        "by_level": {
+          "1": "23/30",
+          "2": "22/30",
+          "3": "14/30",
+          "4": "8/30",
+          "5": "7/30"
+        },
+        "sec": 407.2
+      },
+      "vs_stock": {
+        "cand_wins": 11,
+        "ref_wins": 5,
+        "mcnemar_p": 0.21011
+      }
+    },
+    "IQ3_S_MLP_VP": {
+      "size_gb": 4.033,
+      "kld": {
+        "wiki": {
+          "kld": 0.08367,
+          "ppl": 8.7946,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.03623,
+          "ppl": 2.5719,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 70,
+        "acc_pct": 46.67,
+        "truncated": 76,
+        "mean_tok": 2594.2,
+        "by_level": {
+          "1": "23/30",
+          "2": "20/30",
+          "3": "14/30",
+          "4": "8/30",
+          "5": "5/30"
+        },
+        "sec": 411.4
+      },
+      "vs_stock": {
+        "cand_wins": 6,
+        "ref_wins": 4,
+        "mcnemar_p": 0.75391
+      },
+      "vs_all_vp": {
+        "cand_wins": 3,
+        "ref_wins": 7,
+        "mcnemar_p": 0.34375
+      }
+    }
+  },
+  "build_meta": {
+    "all_vp": {
+      "n_patched": 216,
+      "mean_rho_before": 1.02797,
+      "mean_rho_after": 1.0,
+      "sec": 97.3
+    },
+    "mlp_vp": {
+      "n_patched": 108,
+      "mean_rho_before": 1.02859,
+      "mean_rho_after": 1.0,
+      "sec": 68.8
+    }
+  }
+}

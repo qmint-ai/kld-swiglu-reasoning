@@ -1,0 +1,248 @@
+{
+  "models": {
+    "DeepSeek-R1-Distill-Qwen-7B": {
+      "attn_0.97": {
+        "target_attn_rho": 0.97,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 84,
+          "n_attn": 84,
+          "mlp_rho_before": 1.02816,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02695,
+          "attn_rho_after": 0.97,
+          "sec": 84.1
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.11657,
+            "ppl": 22.066,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.05181,
+            "ppl": 3.4778,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 82,
+          "acc_pct": 54.67,
+          "truncated": 47,
+          "mean_tok": 1834.8,
+          "by_level": {
+            "1": "25/30",
+            "2": "21/30",
+            "3": "17/30",
+            "4": "11/30",
+            "5": "8/30"
+          },
+          "sec": 246.3
+        }
+      },
+      "attn_1.06": {
+        "target_attn_rho": 1.06,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 84,
+          "n_attn": 84,
+          "mlp_rho_before": 1.02816,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02695,
+          "attn_rho_after": 1.06,
+          "sec": 82.5
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.17411,
+            "ppl": 23.4148,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.08332,
+            "ppl": 3.5993,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 81,
+          "acc_pct": 54.0,
+          "truncated": 49,
+          "mean_tok": 1906.5,
+          "by_level": {
+            "1": "24/30",
+            "2": "19/30",
+            "3": "20/30",
+            "4": "11/30",
+            "5": "7/30"
+          },
+          "sec": 249.7
+        }
+      },
+      "attn_1.09": {
+        "target_attn_rho": 1.09,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 84,
+          "n_attn": 84,
+          "mlp_rho_before": 1.02816,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02695,
+          "attn_rho_after": 1.09,
+          "sec": 82.5
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.25351,
+            "ppl": 24.6052,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.12199,
+            "ppl": 3.7009,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 81,
+          "acc_pct": 54.0,
+          "truncated": 52,
+          "mean_tok": 1942.9,
+          "by_level": {
+            "1": "23/30",
+            "2": "20/30",
+            "3": "21/30",
+            "4": "10/30",
+            "5": "7/30"
+          },
+          "sec": 264.1
+        }
+      }
+    },
+    "DeepSeek-R1-Distill-Llama-8B": {
+      "attn_0.97": {
+        "target_attn_rho": 0.97,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 96,
+          "n_attn": 96,
+          "mlp_rho_before": 1.02891,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02936,
+          "attn_rho_after": 0.97,
+          "sec": 99.0
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.17948,
+            "ppl": 12.273,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.09872,
+            "ppl": 3.1209,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 81,
+          "acc_pct": 54.0,
+          "truncated": 36,
+          "mean_tok": 1354.9,
+          "by_level": {
+            "1": "22/30",
+            "2": "22/30",
+            "3": "18/30",
+            "4": "11/30",
+            "5": "8/30"
+          },
+          "sec": 202.3
+        }
+      },
+      "attn_1.06": {
+        "target_attn_rho": 1.06,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 96,
+          "n_attn": 96,
+          "mlp_rho_before": 1.02891,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02936,
+          "attn_rho_after": 1.06,
+          "sec": 87.9
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.24859,
+            "ppl": 13.1561,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.15105,
+            "ppl": 3.3625,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 69,
+          "acc_pct": 46.0,
+          "truncated": 37,
+          "mean_tok": 1298.2,
+          "by_level": {
+            "1": "21/30",
+            "2": "18/30",
+            "3": "16/30",
+            "4": "9/30",
+            "5": "5/30"
+          },
+          "sec": 191.2
+        }
+      },
+      "attn_1.09": {
+        "target_attn_rho": 1.09,
+        "build_meta": {
+          "qtype": "IQ3_S",
+          "n_mlp": 96,
+          "n_attn": 96,
+          "mlp_rho_before": 1.02891,
+          "mlp_rho_after": 1.0,
+          "attn_rho_before": 1.02936,
+          "attn_rho_after": 1.09,
+          "sec": 89.3
+        },
+        "kld": {
+          "wiki": {
+            "kld": 0.31649,
+            "ppl": 13.8896,
+            "rc": 0
+          },
+          "code": {
+            "kld": 0.19667,
+            "ppl": 3.4687,
+            "rc": 0
+          }
+        },
+        "math150": {
+          "n": 150,
+          "correct": 68,
+          "acc_pct": 45.33,
+          "truncated": 38,
+          "mean_tok": 1326.3,
+          "by_level": {
+            "1": "23/30",
+            "2": "16/30",
+            "3": "15/30",
+            "4": "8/30",
+            "5": "6/30"
+          },
+          "sec": 196.1
+        }
+      }
+    }
+  }
+}

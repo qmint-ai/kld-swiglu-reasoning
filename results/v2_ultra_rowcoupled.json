@@ -1,0 +1,203 @@
+{
+  "build": {
+    "skipped": true,
+    "late_iq3s_count": 32,
+    "late_iq3s_sample": [
+      "blk.10.ffn_down_exps.weight",
+      "blk.11.ffn_down_exps.weight",
+      "blk.12.ffn_down_exps.weight",
+      "blk.13.ffn_down_exps.weight",
+      "blk.14.ffn_down_exps.weight",
+      "blk.15.ffn_down_exps.weight",
+      "blk.8.ffn_down_exps.weight",
+      "blk.9.ffn_down_exps.weight",
+      "blk.16.ffn_down_exps.weight",
+      "blk.17.ffn_down_exps.weight"
+    ]
+  },
+  "prestige": {
+    "model": "artifacts/Qwen4-35B-A3B-H8-Ultra-RowCoupled-00001-of-00002.gguf",
+    "size_gb": 15.663,
+    "size_gib": 14.587,
+    "kld": {
+      "ple_iq4_nl": {
+        "wiki": {
+          "kld": 0.11114,
+          "ppl": 5.6005,
+          "same_top_p": 86.869,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.061,
+          "ppl": 1.8223,
+          "same_top_p": 95.503,
+          "rc": 0
+        }
+      }
+    },
+    "prestige": {
+      "tag": "H8_Ultra_RowCoupled",
+      "model_s1": "artifacts/Qwen4-35B-A3B-H8-Ultra-RowCoupled-00001-of-00002.gguf",
+      "size_gb": 15.663,
+      "math500": {
+        "n": 500,
+        "correct": 446,
+        "acc_pct": 89.2,
+        "truncated": 17,
+        "thinking": false,
+        "max_tokens": 4096,
+        "by_level": {
+          "1": "42/43",
+          "2": "89/90",
+          "3": "100/105",
+          "4": "110/128",
+          "5": "105/134"
+        },
+        "sec": 824.1
+      },
+      "mmlu_pro_250": {
+        "n": 250,
+        "correct": 192,
+        "acc_pct": 76.8,
+        "sec": 141.6
+      },
+      "niah": {
+        "16K": {
+          "passed": 0,
+          "total": 5
+        },
+        "28K": {
+          "passed": 0,
+          "total": 5
+        },
+        "sec": 0.1
+      },
+      "gpqa_diamond": {
+        "n": 198,
+        "correct": 144,
+        "acc_pct": 72.73,
+        "sec": 204.9
+      },
+      "humaneval_plus": {
+        "n": 164,
+        "base_pass": 154,
+        "base_pct": 93.9,
+        "plus_pass": 150,
+        "plus_pct": 91.46,
+        "sec": 71.8
+      }
+    },
+    "niah_aime": {
+      "niah_clean": {
+        "16K": {
+          "passed": 5,
+          "total": 5
+        },
+        "28K": {
+          "passed": 5,
+          "total": 5
+        },
+        "sec": 25.1
+      },
+      "aime2024": {
+        "n": 30,
+        "correct": 10,
+        "acc_pct": 33.33,
+        "sec": 146.2
+      }
+    },
+    "avg5_pct": 72.7,
+    "horizon_diag": {
+      "math_quartiles": {
+        "Q1": {
+          "range": [
+            170,
+            460
+          ],
+          "n": 125,
+          "new_ok": 123,
+          "mac24_ok": 123,
+          "ultra_ok": 122
+        },
+        "Q2": {
+          "range": [
+            462,
+            665
+          ],
+          "n": 125,
+          "new_ok": 119,
+          "mac24_ok": 118,
+          "ultra_ok": 119
+        },
+        "Q3": {
+          "range": [
+            665,
+            970
+          ],
+          "n": 125,
+          "new_ok": 112,
+          "mac24_ok": 117,
+          "ultra_ok": 115
+        },
+        "Q4": {
+          "range": [
+            979,
+            4096
+          ],
+          "n": 125,
+          "new_ok": 92,
+          "mac24_ok": 99,
+          "ultra_ok": 95
+        }
+      },
+      "math_truncations": 17,
+      "math_vs_mac24": {
+        "cand_wins": 9,
+        "ref_wins": 20,
+        "mcnemar_p": 0.06143
+      },
+      "math_vs_ultra": {
+        "cand_wins": 14,
+        "ref_wins": 19,
+        "mcnemar_p": 0.48685
+      }
+    }
+  },
+  "fair_aime": {
+    "aime2024": {
+      "set": "AIME2024",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 66,
+      "avg4_pct": 55.0,
+      "maj4_correct": 20,
+      "maj4_pct": 66.67,
+      "pass4_correct": 24,
+      "pass4_pct": 80.0,
+      "trunc_rollouts": 14,
+      "sec": 269.6
+    },
+    "aime2025": {
+      "set": "AIME2025",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 46,
+      "avg4_pct": 38.33,
+      "maj4_correct": 13,
+      "maj4_pct": 43.33,
+      "pass4_correct": 17,
+      "pass4_pct": 56.67,
+      "trunc_rollouts": 13,
+      "sec": 261.3
+    },
+    "combined": {
+      "total_rollouts": 240,
+      "total_correct": 112,
+      "avg4_pct": 46.67,
+      "maj4_correct": 33,
+      "maj4_pct": 55.0
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "variants": {
+    "IQ3_S_stock": {
+      "size_gb": 3.888,
+      "kld": {
+        "wiki": {
+          "kld": 0.18388,
+          "ppl": 12.0609,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.10426,
+          "ppl": 3.1377,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 78,
+        "acc_pct": 52.0,
+        "truncated": 37,
+        "mean_tok": 1327.4,
+        "by_level": {
+          "1": "21/30",
+          "2": "20/30",
+          "3": "17/30",
+          "4": "12/30",
+          "5": "8/30"
+        },
+        "sec": 194.5
+      },
+      "sec": 200.3
+    },
+    "IQ3_S_MLP_VP": {
+      "size_gb": 3.888,
+      "kld": {
+        "wiki": {
+          "kld": 0.1992,
+          "ppl": 12.6428,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.12013,
+          "ppl": 3.2585,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 79,
+        "acc_pct": 52.67,
+        "truncated": 35,
+        "mean_tok": 1279.5,
+        "by_level": {
+          "1": "23/30",
+          "2": "21/30",
+          "3": "17/30",
+          "4": "11/30",
+          "5": "7/30"
+        },
+        "sec": 190.0
+      },
+      "sec": 244.0,
+      "vs_stock": {
+        "cand_wins": 15,
+        "ref_wins": 14,
+        "mcnemar_p": 1.0
+      },
+      "delta_acc_pp": 0.67
+    },
+    "IQ3_S_RS_VP": {
+      "size_gb": 3.888,
+      "kld": {
+        "wiki": {
+          "kld": 0.185,
+          "ppl": 12.3156,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.1091,
+          "ppl": 3.1776,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 69,
+        "acc_pct": 46.0,
+        "truncated": 42,
+        "mean_tok": 1372.8,
+        "by_level": {
+          "1": "23/30",
+          "2": "18/30",
+          "3": "13/30",
+          "4": "8/30",
+          "5": "7/30"
+        },
+        "sec": 196.0
+      },
+      "sec": 202.4,
+      "vs_stock": {
+        "cand_wins": 8,
+        "ref_wins": 17,
+        "mcnemar_p": 0.10775
+      },
+      "delta_acc_pp": -6.0
+    },
+    "IQ3_S_All_VP": {
+      "size_gb": 3.888,
+      "kld": {
+        "wiki": {
+          "kld": 0.16781,
+          "ppl": 12.4975,
+          "rc": 0
+        },
+        "code": {
+          "kld": 0.09702,
+          "ppl": 3.1902,
+          "rc": 0
+        }
+      },
+      "math150": {
+        "n": 150,
+        "correct": 73,
+        "acc_pct": 48.67,
+        "truncated": 37,
+        "mean_tok": 1317.8,
+        "by_level": {
+          "1": "23/30",
+          "2": "19/30",
+          "3": "17/30",
+          "4": "9/30",
+          "5": "5/30"
+        },
+        "sec": 197.3
+      },
+      "sec": 202.6,
+      "vs_stock": {
+        "cand_wins": 7,
+        "ref_wins": 12,
+        "mcnemar_p": 0.35928
+      },
+      "delta_acc_pp": -3.33
+    }
+  },
+  "build_meta": {
+    "rs_vp": {
+      "n_patched": 64,
+      "mean_rho_before": 1.02826,
+      "mean_rho_after": 1.0,
+      "sec": 43.5
+    },
+    "mlp_vp": {
+      "n_patched": 96,
+      "mean_rho_before": 1.02891,
+      "mean_rho_after": 1.0,
+      "sec": 150.6
+    },
+    "all_vp": {
+      "n_patched": 192,
+      "mean_rho_before": 1.02914,
+      "mean_rho_after": 1.0,
+      "sec": 241.9
+    }
+  }
+}

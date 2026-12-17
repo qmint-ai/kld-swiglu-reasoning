@@ -1,0 +1,57 @@
+{
+  "R1-Distill-Qwen-7B_BF16": {
+    "o_proj_1.000": {
+      "math500": {
+        "n": 500,
+        "correct": 270,
+        "acc_pct": 54.0,
+        "truncated": 165,
+        "trunc_loop": 4,
+        "trunc_normal": 161,
+        "mean_tok": 1953.7,
+        "by_level": {
+          "1": "35/43",
+          "2": "60/90",
+          "3": "64/105",
+          "4": "63/128",
+          "5": "48/134"
+        },
+        "sec": 1639.3
+      },
+      "math500_completed": {
+        "completed_n": 335,
+        "completed_ok": 254,
+        "completed_pct": 75.82
+      }
+    },
+    "o_proj_1.033": {
+      "math500": {
+        "n": 500,
+        "correct": 285,
+        "acc_pct": 57.0,
+        "truncated": 153,
+        "trunc_loop": 4,
+        "trunc_normal": 149,
+        "mean_tok": 1923.2,
+        "by_level": {
+          "1": "36/43",
+          "2": "64/90",
+          "3": "65/105",
+          "4": "73/128",
+          "5": "47/134"
+        },
+        "sec": 1612.7
+      },
+      "math500_completed": {
+        "completed_n": 347,
+        "completed_ok": 273,
+        "completed_pct": 78.67
+      },
+      "vs_1.000_math500": {
+        "cand_wins": 30,
+        "ref_wins": 15,
+        "p": 0.0357
+      }
+    }
+  }
+}

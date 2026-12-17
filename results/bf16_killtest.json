@@ -1,0 +1,190 @@
+{
+  "qwen7b_math500_3k_anti_collider": {
+    "both_completed_n": 315,
+    "cand_ok": 243,
+    "ref_ok": 241,
+    "cand_pct": 77.14,
+    "ref_pct": 76.51
+  },
+  "gate1_qwen7b_bf16_humaneval_plus": {
+    "o_proj_1.000": {
+      "he_plus": {
+        "n": 164,
+        "base_pass": 104,
+        "plus_pass": 101,
+        "plus_pct": 61.59,
+        "trunc": 56,
+        "plus_counts": {
+          "Pass_Plus": 101,
+          "SyntaxError": 54,
+          "AssertionError": 5,
+          "Plus_Only_AssertionError": 3,
+          "ValueError": 1
+        },
+        "sec": 648.2
+      },
+      "completed": {
+        "completed_n": 108,
+        "completed_ok": 99,
+        "completed_pct": 91.67
+      }
+    },
+    "o_proj_1.033": {
+      "he_plus": {
+        "n": 164,
+        "base_pass": 107,
+        "plus_pass": 105,
+        "plus_pct": 64.02,
+        "trunc": 55,
+        "plus_counts": {
+          "Pass_Plus": 105,
+          "SyntaxError": 52,
+          "Plus_Only_AssertionError": 2,
+          "AssertionError": 5
+        },
+        "sec": 667.3
+      },
+      "completed": {
+        "completed_n": 109,
+        "completed_ok": 102,
+        "completed_pct": 93.58
+      },
+      "vs_1.000": {
+        "cand_wins": 13,
+        "ref_wins": 9,
+        "p": 0.52347
+      },
+      "both_completed": {
+        "both_completed_n": 93,
+        "cand_ok": 88,
+        "ref_ok": 89,
+        "cand_pct": 94.62,
+        "ref_pct": 95.7
+      }
+    }
+  },
+  "gate2_qwen7b_bf16_math150_8k": {
+    "o_proj_1.000": {
+      "math150_8k": {
+        "n": 150,
+        "correct": 102,
+        "acc_pct": 68.0,
+        "truncated": 15,
+        "trunc_loop": 1,
+        "trunc_normal": 14,
+        "mean_tok": 2533.7,
+        "by_level": {
+          "1": "25/30",
+          "2": "22/30",
+          "3": "24/30",
+          "4": "17/30",
+          "5": "14/30"
+        },
+        "sec": 714.8
+      },
+      "completed": {
+        "completed_n": 135,
+        "completed_ok": 102,
+        "completed_pct": 75.56
+      }
+    },
+    "o_proj_1.033": {
+      "math150_8k": {
+        "n": 150,
+        "correct": 105,
+        "acc_pct": 70.0,
+        "truncated": 17,
+        "trunc_loop": 1,
+        "trunc_normal": 16,
+        "mean_tok": 2648.3,
+        "by_level": {
+          "1": "25/30",
+          "2": "24/30",
+          "3": "23/30",
+          "4": "18/30",
+          "5": "15/30"
+        },
+        "sec": 811.8
+      },
+      "completed": {
+        "completed_n": 133,
+        "completed_ok": 104,
+        "completed_pct": 78.2
+      },
+      "vs_1.000": {
+        "cand_wins": 5,
+        "ref_wins": 2,
+        "p": 0.45312
+      },
+      "both_completed": {
+        "both_completed_n": 130,
+        "cand_ok": 102,
+        "ref_ok": 99,
+        "cand_pct": 78.46,
+        "ref_pct": 76.15
+      }
+    }
+  },
+  "gate3_llama8b_bf16_math150_3k": {
+    "o_proj_1.000": {
+      "math150_3k": {
+        "n": 150,
+        "correct": 77,
+        "acc_pct": 51.33,
+        "truncated": 35,
+        "trunc_loop": 1,
+        "trunc_normal": 34,
+        "mean_tok": 1299.6,
+        "by_level": {
+          "1": "23/30",
+          "2": "19/30",
+          "3": "19/30",
+          "4": "12/30",
+          "5": "4/30"
+        },
+        "sec": 387.5
+      },
+      "completed": {
+        "completed_n": 115,
+        "completed_ok": 75,
+        "completed_pct": 65.22
+      }
+    },
+    "o_proj_1.033": {
+      "math150_3k": {
+        "n": 150,
+        "correct": 79,
+        "acc_pct": 52.67,
+        "truncated": 35,
+        "trunc_loop": 0,
+        "trunc_normal": 35,
+        "mean_tok": 1313.4,
+        "by_level": {
+          "1": "24/30",
+          "2": "18/30",
+          "3": "19/30",
+          "4": "12/30",
+          "5": "6/30"
+        },
+        "sec": 380.7
+      },
+      "completed": {
+        "completed_n": 115,
+        "completed_ok": 78,
+        "completed_pct": 67.83
+      },
+      "vs_1.000": {
+        "cand_wins": 9,
+        "ref_wins": 7,
+        "p": 0.80362
+      },
+      "both_completed": {
+        "both_completed_n": 112,
+        "cand_ok": 75,
+        "ref_ok": 73,
+        "cand_pct": 66.96,
+        "ref_pct": 65.18
+      }
+    }
+  }
+}

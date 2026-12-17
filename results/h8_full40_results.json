@@ -1,0 +1,108 @@
+{
+  "build": {
+    "size_gb": 15.663,
+    "n_tensors_patched": 96,
+    "mean_down_rho_before": 1.02862,
+    "mean_gate_up_rho_before": 1.01438,
+    "post_verify_rho": {
+      "blk.8.ffn_down_exps.weight": 1.0,
+      "blk.20.ffn_down_exps.weight": 1.0,
+      "blk.20.ffn_gate_exps.weight": 1.0,
+      "blk.39.ffn_up_exps.weight": 1.0
+    },
+    "build_sec": 70.5
+  },
+  "kld": {
+    "wiki": {
+      "kld": 0.11246,
+      "ppl": 5.5421,
+      "same_top_p": 87.39,
+      "rc": 0
+    },
+    "code": {
+      "kld": 0.06182,
+      "ppl": 1.8077,
+      "same_top_p": 95.487,
+      "rc": 0
+    }
+  },
+  "aime2024": {
+    "set": "AIME2024",
+    "max_tokens": 3800,
+    "n_problems": 30,
+    "total_rollouts": 120,
+    "total_correct": 46,
+    "avg4_pct": 38.33,
+    "maj4_correct": 14,
+    "maj4_pct": 46.67,
+    "pass4_correct": 18,
+    "pass4_pct": 60.0,
+    "trunc_rollouts": 12,
+    "trunc_loop": 0,
+    "trunc_normal": 12,
+    "jsonl": "artifacts/h8_full40_aime24.jsonl",
+    "sec": 231.6
+  },
+  "aime2025": {
+    "set": "AIME2025",
+    "max_tokens": 3800,
+    "n_problems": 30,
+    "total_rollouts": 120,
+    "total_correct": 47,
+    "avg4_pct": 39.17,
+    "maj4_correct": 14,
+    "maj4_pct": 46.67,
+    "pass4_correct": 16,
+    "pass4_pct": 53.33,
+    "trunc_rollouts": 14,
+    "trunc_loop": 0,
+    "trunc_normal": 14,
+    "jsonl": "artifacts/h8_full40_aime25.jsonl",
+    "sec": 250.1
+  },
+  "combined": {
+    "total_rollouts": 240,
+    "total_correct": 93,
+    "avg4_pct": 38.75,
+    "maj4_correct": 28,
+    "maj4_pct": 46.67,
+    "trunc_rollouts": 26
+  },
+  "cluster_bootstrap": {
+    "vs_PureDeFudge_8L": {
+      "aime2024": {
+        "n_clusters": 30,
+        "cand_pct": 38.33,
+        "ref_pct": 55.83,
+        "diff_pp": -17.5,
+        "ci95_pp": [
+          -27.52,
+          -7.5
+        ],
+        "p_cluster_boot": 0.0012
+      },
+      "aime2025": {
+        "n_clusters": 30,
+        "cand_pct": 39.17,
+        "ref_pct": 38.33,
+        "diff_pp": 0.83,
+        "ci95_pp": [
+          -8.33,
+          9.17
+        ],
+        "p_cluster_boot": 0.9279
+      },
+      "combined_60": {
+        "n_clusters": 60,
+        "cand_pct": 38.75,
+        "ref_pct": 47.08,
+        "diff_pp": -8.33,
+        "ci95_pp": [
+          -15.83,
+          -1.25
+        ],
+        "p_cluster_boot": 0.0267
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "IQ3_S_stock": {
+    "aime2024": {
+      "set": "AIME2024",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 12,
+      "avg4_pct": 10.0,
+      "maj4_correct": 5,
+      "maj4_pct": 16.67,
+      "pass4_correct": 5,
+      "pass4_pct": 16.67,
+      "trunc_rollouts": 108,
+      "sec": 356.7
+    },
+    "aime2025": {
+      "set": "AIME2025",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 12,
+      "avg4_pct": 10.0,
+      "maj4_correct": 5,
+      "maj4_pct": 16.67,
+      "pass4_correct": 5,
+      "pass4_pct": 16.67,
+      "trunc_rollouts": 108,
+      "sec": 361.8
+    },
+    "combined": {
+      "total_rollouts": 240,
+      "total_correct": 24,
+      "avg4_pct": 10.0,
+      "maj4_correct": 10,
+      "maj4_pct": 16.67
+    }
+  },
+  "IQ3_S_All_VP": {
+    "aime2024": {
+      "set": "AIME2024",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 12,
+      "avg4_pct": 10.0,
+      "maj4_correct": 6,
+      "maj4_pct": 20.0,
+      "pass4_correct": 6,
+      "pass4_pct": 20.0,
+      "trunc_rollouts": 109,
+      "sec": 364.5
+    },
+    "aime2025": {
+      "set": "AIME2025",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 15,
+      "avg4_pct": 12.5,
+      "maj4_correct": 5,
+      "maj4_pct": 16.67,
+      "pass4_correct": 6,
+      "pass4_pct": 20.0,
+      "trunc_rollouts": 105,
+      "sec": 358.6
+    },
+    "combined": {
+      "total_rollouts": 240,
+      "total_correct": 27,
+      "avg4_pct": 11.25,
+      "maj4_correct": 11,
+      "maj4_pct": 18.33
+    }
+  },
+  "IQ3_S_MLP_VP": {
+    "aime2024": {
+      "set": "AIME2024",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 15,
+      "avg4_pct": 12.5,
+      "maj4_correct": 6,
+      "maj4_pct": 20.0,
+      "pass4_correct": 6,
+      "pass4_pct": 20.0,
+      "trunc_rollouts": 105,
+      "sec": 350.6
+    },
+    "aime2025": {
+      "set": "AIME2025",
+      "n_problems": 30,
+      "n_seeds": 4,
+      "total_rollouts": 120,
+      "total_correct": 20,
+      "avg4_pct": 16.67,
+      "maj4_correct": 7,
+      "maj4_pct": 23.33,
+      "pass4_correct": 7,
+      "pass4_pct": 23.33,
+      "trunc_rollouts": 100,
+      "sec": 359.3
+    },
+    "combined": {
+      "total_rollouts": 240,
+      "total_correct": 35,
+      "avg4_pct": 14.58,
+      "maj4_correct": 13,
+      "maj4_pct": 21.67
+    }
+  }
+}
