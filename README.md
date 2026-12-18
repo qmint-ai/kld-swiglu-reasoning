@@ -3,7 +3,7 @@
 Official reproducibility archive, Algorithm 1 offline VP patcher, compact per-item outcomes (`24,818` rollouts), cluster-bootstrap & multiplicity verifiers, and figure generator for:
 
 > **Thuat Nguyen (2026).** *When Per-Token KL Divergence Misranks Low-Bit LLMs: SwiGLU Scaling and Reasoning Under Token Budgets.*  
-> **Preprint (Zenodo v1 DOI):** [`10.5281/zenodo.25321243`](https://doi.org/10.5281/zenodo.25321243) (Concept DOI: [`10.5281/zenodo.25321242`](https://doi.org/10.5281/zenodo.25321242)) · **PDF:** [`paper/`](paper/Nguyen2026_PerToken_KLD_SwiGLU_Scaling_Reasoning.pdf)
+> **Preprint (Zenodo Concept DOI):** [`10.5281/zenodo.25321242`](https://doi.org/10.5281/zenodo.25321242) (v1: [`10.5281/zenodo.25321243`](https://doi.org/10.5281/zenodo.25321243)) · **PDF:** [`paper/`](paper/Nguyen2026_PerToken_KLD_SwiGLU_Scaling_Reasoning.pdf)
 
 ### Key Findings
 - **Near-Cubic SwiGLU Write-Norm Scaling:** Multiplicative scale bloat across `gate`/`up`/`down` inflates isolated MLP write norms by `+7.18–8.08%` (`g_act = 1.063–1.064`). Zero-extra-bit, calibration-free per-superblock Variance Preservation (**Algorithm 1**, `All-VP`) restores `g_act = 0.974–0.975` (`≈ cos³θ`) with zero runtime patches.
@@ -63,7 +63,7 @@ python3 scripts/patch_gguf_vp.py --bf16 model-BF16.gguf --stock model-IQ3_S.gguf
   year      = {2026},
   month     = dec,
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25321243},
-  url       = {https://doi.org/10.5281/zenodo.25321243}
+  doi       = {10.5281/zenodo.25321242},
+  url       = {https://doi.org/10.5281/zenodo.25321242}
 }
 ```

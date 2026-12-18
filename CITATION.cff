@@ -7,8 +7,8 @@ authors:
     given-names: Thuat
     email: thuat@qmint.ai
 date-released: "2026-12-17"
-doi: 10.5281/zenodo.25321243
-url: "https://doi.org/10.5281/zenodo.25321243"
+doi: 10.5281/zenodo.25321242
+url: "https://doi.org/10.5281/zenodo.25321242"
 repository-code: "https://github.com/qmint-ai/kld-swiglu-reasoning"
 license: MIT
 preferred-citation:
@@ -19,5 +19,5 @@ preferred-citation:
       given-names: Thuat
       email: thuat@qmint.ai
   year: 2026
-  doi: 10.5281/zenodo.25321243
-  url: "https://doi.org/10.5281/zenodo.25321243"
+  doi: 10.5281/zenodo.25321242
+  url: "https://doi.org/10.5281/zenodo.25321242"
